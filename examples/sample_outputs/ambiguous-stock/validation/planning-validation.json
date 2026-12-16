@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "PASS: normalized requirement is non-empty.",
+    "PASS: task IDs and acyclic dependency references are valid.",
+    "PASS: 1 blocking clarification(s) surfaced; generation must remain paused."
+  ],
+  "failures": [],
+  "status": "passed_with_open_questions"
+}

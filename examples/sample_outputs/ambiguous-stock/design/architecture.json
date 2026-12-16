@@ -1,0 +1,33 @@
+{
+  "components": [
+    "API boundary with validated request/response contracts",
+    "Domain service containing business rules",
+    "Persistence adapter with an explicit data model",
+    "Observability and analytics pipeline separated from request handling",
+    "Automated tests and a validation gate before release"
+  ],
+  "context": "Greenfield: begin with a small independently deployable service boundary.",
+  "data_flow": [
+    "Client request -> API validation -> domain service",
+    "Domain service -> persistence transaction",
+    "Business event -> analytics/observability sink",
+    "Automated checks -> reviewable validation report"
+  ],
+  "quality_attributes": [
+    "Scale stateless API workers horizontally",
+    "Keep persistence and event-delivery failure modes explicit",
+    "Prioritize analytics, decision_support without assuming unspecified business rules"
+  ],
+  "repository_context": {
+    "architecture_signals": [
+      "No repository supplied; treating request as greenfield."
+    ],
+    "files_scanned": 0,
+    "languages": [],
+    "manifests": [],
+    "provided": false,
+    "read_only": true,
+    "relevant_files": []
+  },
+  "title": "Proposed system architecture"
+}

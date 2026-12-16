@@ -1,0 +1,12 @@
+test_conflicting_custom_code_returns_conflict (test_app.UrlShortenerApiTests.test_conflicting_custom_code_returns_conflict) ... ok
+test_create_redirect_and_analytics (test_app.UrlShortenerApiTests.test_create_redirect_and_analytics) ... ok
+test_health_endpoint (test_app.UrlShortenerApiTests.test_health_endpoint) ... ok
+test_missing_short_code_and_analytics_return_not_found (test_app.UrlShortenerApiTests.test_missing_short_code_and_analytics_return_not_found) ... ok
+test_persistence_failure_is_reported_as_unavailable (test_app.UrlShortenerApiTests.test_persistence_failure_is_reported_as_unavailable) ... ok
+test_rejects_invalid_json_and_content_type (test_app.UrlShortenerApiTests.test_rejects_invalid_json_and_content_type) ... ok
+test_rejects_non_http_url (test_app.UrlShortenerApiTests.test_rejects_non_http_url) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 4.077s
+
+OK

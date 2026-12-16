@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-12-15T18:53:43.736315+00:00",
+  "run_id": "ambiguous-stock",
+  "source_repository_modified": false,
+  "status": "awaiting_clarification",
+  "workflow_mode": "deterministic-offline"
+}

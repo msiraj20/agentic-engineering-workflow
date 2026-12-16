@@ -1,0 +1,23 @@
+{
+  "generation_approved": true,
+  "source_repository_modified": false,
+  "status": "passed_with_limits",
+  "validation": {
+    "checks": [
+      "PASS: required artifact exists: input/original-requirement.txt",
+      "PASS: required artifact exists: input/normalized-requirement.json",
+      "PASS: required artifact exists: plan/tasks.json",
+      "PASS: required artifact exists: design/architecture.json",
+      "PASS: required artifact exists: risk/risk-register.json",
+      "INFO: no executable service generated for this requirement; domain-specific implementation remains review work."
+    ],
+    "failures": [],
+    "generation_dependencies": [
+      "code_generation",
+      "contract_generation",
+      "documentation_generation",
+      "test_design"
+    ],
+    "status": "passed_with_limits"
+  }
+}

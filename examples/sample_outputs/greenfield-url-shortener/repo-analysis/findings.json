@@ -1,0 +1,11 @@
+{
+  "architecture_signals": [
+    "No repository supplied; treating request as greenfield."
+  ],
+  "files_scanned": 0,
+  "languages": [],
+  "manifests": [],
+  "provided": false,
+  "read_only": true,
+  "relevant_files": []
+}

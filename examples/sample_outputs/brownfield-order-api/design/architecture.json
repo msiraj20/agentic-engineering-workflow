@@ -1,0 +1,45 @@
+{
+  "components": [
+    "API boundary with validated request/response contracts",
+    "Domain service containing business rules",
+    "Persistence adapter with an explicit data model",
+    "Observability and analytics pipeline separated from request handling",
+    "Automated tests and a validation gate before release"
+  ],
+  "context": "Brownfield: inspect 2 relevant source paths and 1 build manifests before changing interfaces.",
+  "data_flow": [
+    "Client request -> API validation -> domain service",
+    "Domain service -> persistence transaction",
+    "Business event -> analytics/observability sink",
+    "Automated checks -> reviewable validation report"
+  ],
+  "quality_attributes": [
+    "Scale stateless API workers horizontally",
+    "Keep persistence and event-delivery failure modes explicit",
+    "Prioritize api, persistence without assuming unspecified business rules"
+  ],
+  "repository_context": {
+    "architecture_signals": [
+      "Build/dependency manifests found: 1.",
+      "Test-related paths found.",
+      "API/controller naming signals found."
+    ],
+    "files_scanned": 4,
+    "languages": [
+      ".md",
+      ".py",
+      ".toml"
+    ],
+    "manifests": [
+      "pyproject.toml"
+    ],
+    "provided": true,
+    "read_only": true,
+    "relevant_files": [
+      "src/orders/api.py",
+      "tests/test_orders.py"
+    ],
+    "root": "C:\\AP\\examples\\sample_repo"
+  },
+  "title": "Proposed system architecture"
+}

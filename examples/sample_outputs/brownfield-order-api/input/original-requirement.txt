@@ -1,0 +1,1 @@
+In the existing Orders API, add idempotent order creation with a request key, durable persistence, and integration tests. Preserve current API behavior and document compatibility risks.

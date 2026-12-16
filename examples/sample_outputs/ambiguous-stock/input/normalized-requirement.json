@@ -1,0 +1,18 @@
+{
+  "assumptions": [],
+  "capabilities": [
+    "analytics",
+    "decision_support"
+  ],
+  "category": "greenfield",
+  "clarifications": {},
+  "normalized": "Build a scalable stock recommender with analysis-backed decisions and analytics.",
+  "open_questions": [
+    {
+      "id": "stock_domain",
+      "question": "Does 'stock' mean publicly traded equities or inventory stock?",
+      "reason": "The domain changes data sources, safety constraints, and system design."
+    }
+  ],
+  "original": "Build a scalable stock recommender with analysis-backed decisions and analytics."
+}

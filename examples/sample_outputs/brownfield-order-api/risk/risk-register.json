@@ -1,0 +1,28 @@
+{
+  "risks": [
+    {
+      "mitigation": "Record expected throughput, latency, availability, and retention as open decisions.",
+      "risk": "Unspecified non-functional targets may make scalability claims untestable.",
+      "severity": "medium"
+    },
+    {
+      "mitigation": "Use repository findings, produce an isolated diff, and require human review before applying.",
+      "risk": "Generated changes may conflict with existing conventions or compatibility requirements.",
+      "severity": "high"
+    },
+    {
+      "mitigation": "Surface assumptions and block generation when domain-critical questions remain unanswered.",
+      "risk": "Domain rules inferred from prose may be incomplete or unsafe.",
+      "severity": "high"
+    },
+    {
+      "mitigation": "Separate demo validation from load, resilience, security, and deployment testing.",
+      "risk": "Local demo infrastructure does not prove production-scale behavior.",
+      "severity": "medium"
+    }
+  ],
+  "tradeoffs": [
+    "A local SQLite demo favors easy evaluation over multi-region write scalability.",
+    "Deterministic offline agents improve reproducibility but do not replace expert review or a domain model."
+  ]
+}

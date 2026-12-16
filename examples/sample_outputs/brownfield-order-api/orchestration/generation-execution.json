@@ -1,0 +1,74 @@
+{
+  "artifact_validation": {
+    "attempts": 1,
+    "dependencies": [
+      "code_generation",
+      "contract_generation",
+      "test_design",
+      "documentation_generation"
+    ],
+    "error": null,
+    "output": {
+      "checks": [
+        "PASS: required artifact exists: input/original-requirement.txt",
+        "PASS: required artifact exists: input/normalized-requirement.json",
+        "PASS: required artifact exists: plan/tasks.json",
+        "PASS: required artifact exists: design/architecture.json",
+        "PASS: required artifact exists: risk/risk-register.json",
+        "INFO: no executable service generated for this requirement; domain-specific implementation remains review work."
+      ],
+      "failures": [],
+      "generation_dependencies": [
+        "code_generation",
+        "contract_generation",
+        "documentation_generation",
+        "test_design"
+      ],
+      "status": "passed_with_limits"
+    },
+    "state": "succeeded",
+    "task_id": "artifact_validation"
+  },
+  "code_generation": {
+    "attempts": 1,
+    "dependencies": [],
+    "error": null,
+    "output": {
+      "generated": false,
+      "kind": "review_scaffold",
+      "path": "C:\\AP\\examples\\sample_outputs\\brownfield-order-api\\generated\\implementation-not-generated.txt"
+    },
+    "state": "succeeded",
+    "task_id": "code_generation"
+  },
+  "contract_generation": {
+    "attempts": 1,
+    "dependencies": [],
+    "error": null,
+    "output": {
+      "path": "C:\\AP\\examples\\sample_outputs\\brownfield-order-api\\design\\api-contract.json"
+    },
+    "state": "succeeded",
+    "task_id": "contract_generation"
+  },
+  "documentation_generation": {
+    "attempts": 1,
+    "dependencies": [],
+    "error": null,
+    "output": {
+      "path": "C:\\AP\\examples\\sample_outputs\\brownfield-order-api\\docs\\architecture.md"
+    },
+    "state": "succeeded",
+    "task_id": "documentation_generation"
+  },
+  "test_design": {
+    "attempts": 1,
+    "dependencies": [],
+    "error": null,
+    "output": {
+      "path": "C:\\AP\\examples\\sample_outputs\\brownfield-order-api\\tests\\test-plan.json"
+    },
+    "state": "succeeded",
+    "task_id": "test_design"
+  }
+}

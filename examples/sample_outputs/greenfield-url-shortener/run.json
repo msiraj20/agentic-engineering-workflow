@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-12-15T18:53:38.927599+00:00",
+  "run_id": "greenfield-url-shortener",
+  "source_repository_modified": false,
+  "status": "plan_approved",
+  "workflow_mode": "deterministic-offline"
+}

@@ -1,0 +1,16 @@
+{
+  "assumptions": [
+    "Demo scope uses HTTP/HTTPS destinations and SQLite for local execution.",
+    "Authentication, multi-region deployment, and abuse prevention are out of scope for the demo."
+  ],
+  "capabilities": [
+    "api",
+    "persistence",
+    "analytics"
+  ],
+  "category": "greenfield",
+  "clarifications": {},
+  "normalized": "Build a scalable URL shortener service with APIs, persistence, and analytics.",
+  "open_questions": [],
+  "original": "Build a scalable URL shortener service with APIs, persistence, and analytics."
+}

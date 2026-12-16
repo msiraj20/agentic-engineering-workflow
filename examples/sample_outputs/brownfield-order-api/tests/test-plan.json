@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "case": "Valid input follows the expected business flow.",
+      "category": "positive"
+    },
+    {
+      "case": "Missing, malformed, or invalid input is rejected explicitly.",
+      "category": "negative"
+    },
+    {
+      "case": "Limits, duplicate requests, and empty states are covered.",
+      "category": "boundary"
+    },
+    {
+      "case": "Persistence or dependency failures are visible and do not report false success.",
+      "category": "resilience"
+    },
+    {
+      "case": "API, domain behavior, persistence, and analytics agree end to end.",
+      "category": "integration"
+    }
+  ],
+  "strategy": "unit + integration + negative + boundary"
+}

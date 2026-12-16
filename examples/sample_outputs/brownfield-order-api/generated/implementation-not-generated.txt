@@ -1,0 +1,1 @@
+No executable implementation template matches this requirement. The plan, proposed architecture, API intent, and test strategy are provided for human review; domain-specific implementation is not fabricated.

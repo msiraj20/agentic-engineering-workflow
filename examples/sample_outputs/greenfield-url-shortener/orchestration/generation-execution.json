@@ -1,0 +1,75 @@
+{
+  "artifact_validation": {
+    "attempts": 1,
+    "dependencies": [
+      "code_generation",
+      "contract_generation",
+      "test_design",
+      "documentation_generation"
+    ],
+    "error": null,
+    "output": {
+      "checks": [
+        "PASS: required artifact exists: input/original-requirement.txt",
+        "PASS: required artifact exists: input/normalized-requirement.json",
+        "PASS: required artifact exists: plan/tasks.json",
+        "PASS: required artifact exists: design/architecture.json",
+        "PASS: required artifact exists: risk/risk-register.json",
+        "PASS: URL shortener service generated.",
+        "PASS: generated URL shortener unit/integration tests."
+      ],
+      "failures": [],
+      "generation_dependencies": [
+        "code_generation",
+        "contract_generation",
+        "documentation_generation",
+        "test_design"
+      ],
+      "status": "passed"
+    },
+    "state": "succeeded",
+    "task_id": "artifact_validation"
+  },
+  "code_generation": {
+    "attempts": 1,
+    "dependencies": [],
+    "error": null,
+    "output": {
+      "generated": true,
+      "kind": "url_shortener_demo",
+      "path": "C:\\AP\\examples\\sample_outputs\\greenfield-url-shortener\\generated\\url_shortener"
+    },
+    "state": "succeeded",
+    "task_id": "code_generation"
+  },
+  "contract_generation": {
+    "attempts": 1,
+    "dependencies": [],
+    "error": null,
+    "output": {
+      "path": "C:\\AP\\examples\\sample_outputs\\greenfield-url-shortener\\design\\openapi.yaml"
+    },
+    "state": "succeeded",
+    "task_id": "contract_generation"
+  },
+  "documentation_generation": {
+    "attempts": 1,
+    "dependencies": [],
+    "error": null,
+    "output": {
+      "path": "C:\\AP\\examples\\sample_outputs\\greenfield-url-shortener\\docs\\architecture.md"
+    },
+    "state": "succeeded",
+    "task_id": "documentation_generation"
+  },
+  "test_design": {
+    "attempts": 1,
+    "dependencies": [],
+    "error": null,
+    "output": {
+      "path": "C:\\AP\\examples\\sample_outputs\\greenfield-url-shortener\\tests\\test-plan.json"
+    },
+    "state": "succeeded",
+    "task_id": "test_design"
+  }
+}

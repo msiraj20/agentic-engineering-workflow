@@ -1,0 +1,23 @@
+{
+  "architecture_signals": [
+    "Build/dependency manifests found: 1.",
+    "Test-related paths found.",
+    "API/controller naming signals found."
+  ],
+  "files_scanned": 4,
+  "languages": [
+    ".md",
+    ".py",
+    ".toml"
+  ],
+  "manifests": [
+    "pyproject.toml"
+  ],
+  "provided": true,
+  "read_only": true,
+  "relevant_files": [
+    "src/orders/api.py",
+    "tests/test_orders.py"
+  ],
+  "root": "C:\\AP\\examples\\sample_repo"
+}
